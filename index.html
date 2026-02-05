@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Workit - Team Dashboard</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="dashboard-wrapper">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <h4 class="sidebar-brand">Workit</h4>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="#" class="nav-item">
+            <i class="bi bi-grid-1x2"></i>
+            <span>Dashboard</span>
+          </a>
+          <a href="#" class="nav-item">
+            <i class="bi bi-building"></i>
+            <span>Available units</span>
+          </a>
+          <a href="#" class="nav-item">
+            <i class="bi bi-shield-check"></i>
+            <span>Invoices</span>
+          </a>
+          <a href="#" class="nav-item">
+            <i class="bi bi-clock-history"></i>
+            <span>Projects</span>
+          </a>
+          <a href="#" class="nav-item">
+            <i class="bi bi-share"></i>
+            <span>Social media</span>
+          </a>
+          <a href="#" class="nav-item">
+            <i class="bi bi-grid-3x3-gap"></i>
+            <span>Integrations</span>
+          </a>
+          <a href="#" class="nav-item">
+            <i class="bi bi-book"></i>
+            <span>Documentation</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <a href="#" class="nav-item">
+            <i class="bi bi-gear"></i>
+            <span>Settings</span>
+          </a>
+          <a href="#" class="nav-item">
+            <i class="bi bi-question-circle"></i>
+            <span>Help center</span>
+          </a>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <!-- Top Header -->
+        <header class="top-header">
+          <div class="header-left">
+            <div class="dropdown">
+              <button
+                class="btn btn-link dropdown-toggle team-dropdown"
+                type="button"
+                data-bs-toggle="dropdown"
+              >
+                Team
+              </button>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Team</a></li>
+                <li><a class="dropdown-item" href="#">Department</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="header-right">
+            <button class="btn btn-primary new-user-btn">
+              <i class="bi bi-plus-lg"></i> New user
+            </button>
+            <button class="btn btn-icon">
+              <i class="bi bi-bell"></i>
+            </button>
+            <button class="btn btn-icon">
+              <i class="bi bi-search"></i>
+            </button>
+            <div class="user-avatar">
+              <img
+                src="https://i.pravatar.cc/40?img=12"
+                alt="User"
+                class="rounded-circle"
+              />
+            </div>
+          </div>
+        </header>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+          <div class="filter-left">
+            <button class="btn btn-outline-secondary filter-btn">
+              <i class="bi bi-funnel"></i> Filter users
+            </button>
+            <div class="search-input-wrapper">
+              <i class="bi bi-search search-icon"></i>
+              <input
+                type="text"
+                class="form-control search-input"
+                placeholder="Try 'Miami beachhouse'"
+              />
+            </div>
+          </div>
+          <div class="filter-right">
+            <div class="dropdown">
+              <button
+                class="btn btn-link dropdown-toggle sort-dropdown"
+                type="button"
+                data-bs-toggle="dropdown"
+              >
+                Sort by date
+              </button>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Sort by date</a></li>
+                <li><a class="dropdown-item" href="#">Sort by name</a></li>
+              </ul>
+            </div>
+            <button class="btn btn-icon">
+              <i class="bi bi-three-dots-vertical"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Team Members Grid -->
+        <div class="team-grid">
+          <!-- Team Member Card 1 -->
+          <div class="team-card">
+            <div class="card-body">
+              <div class="member-avatar mb-3">
+                <img
+                  src="https://i.pravatar.cc/120?img=13"
+                  alt="Robert Whistable"
+                  class="rounded-circle"
+                />
+              </div>
+              <h5 class="member-name">Robert Whistable</h5>
+              <p class="member-role">Product manager</p>
+
+              <div class="member-stats">
+                <div class="stat-item">
+                  <span class="stat-label">Projects</span>
+                  <span class="stat-value">24</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Tasks</span>
+                  <span class="stat-value">132</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Insights</span>
+                  <span class="stat-value">31</span>
+                </div>
+              </div>
+
+              <button class="btn btn-outline-dark btn-view-profile">
+                View profile
+              </button>
+            </div>
+          </div>
+
+          <!-- Team Member Card 2 -->
+          <div class="team-card">
+            <div class="card-body">
+              <div class="member-avatar mb-3">
+                <img
+                  src="https://i.pravatar.cc/120?img=33"
+                  alt="Francois Bosteng"
+                  class="rounded-circle"
+                />
+              </div>
+              <h5 class="member-name">Francois Bosteng</h5>
+              <p class="member-role">Product manager</p>
+
+              <div class="member-stats">
+                <div class="stat-item">
+                  <span class="stat-label">Projects</span>
+                  <span class="stat-value">24</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Tasks</span>
+                  <span class="stat-value">132</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Insights</span>
+                  <span class="stat-value">31</span>
+                </div>
+              </div>
+
+              <button class="btn btn-outline-dark btn-view-profile">
+                View profile
+              </button>
+            </div>
+          </div>
+
+          <!-- Team Member Card 3 -->
+          <div class="team-card">
+            <div class="card-body">
+              <div class="member-avatar mb-3">
+                <img
+                  src="https://i.pravatar.cc/120?img=27"
+                  alt="Elliot Bradbury"
+                  class="rounded-circle"
+                />
+              </div>
+              <h5 class="member-name">Elliot Bradbury</h5>
+              <p class="member-role">Product manager</p>
+
+              <div class="member-stats">
+                <div class="stat-item">
+                  <span class="stat-label">Projects</span>
+                  <span class="stat-value">24</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Tasks</span>
+                  <span class="stat-value">132</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Insights</span>
+                  <span class="stat-value">31</span>
+                </div>
+              </div>
+
+              <button class="btn btn-outline-dark btn-view-profile">
+                View profile
+              </button>
+            </div>
+          </div>
+
+          <!-- Team Member Card 4 -->
+          <div class="team-card">
+            <div class="card-body">
+              <div class="member-avatar mb-3">
+                <img
+                  src="https://i.pravatar.cc/120?img=14"
+                  alt="Carlos Heroa"
+                  class="rounded-circle"
+                />
+              </div>
+              <h5 class="member-name">Carlos Heroa</h5>
+              <p class="member-role">Product manager</p>
+
+              <div class="member-stats">
+                <div class="stat-item">
+                  <span class="stat-label">Projects</span>
+                  <span class="stat-value">24</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Tasks</span>
+                  <span class="stat-value">132</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Insights</span>
+                  <span class="stat-value">31</span>
+                </div>
+              </div>
+
+              <button class="btn btn-outline-dark btn-view-profile">
+                View profile
+              </button>
+            </div>
+          </div>
+
+          <!-- Team Member Card 5 -->
+          <div class="team-card">
+            <div class="card-body">
+              <div class="member-avatar mb-3">
+                <img
+                  src="https://i.pravatar.cc/120?img=32"
+                  alt="Paul Sheratt"
+                  class="rounded-circle"
+                />
+              </div>
+              <h5 class="member-name">Paul Sheratt</h5>
+              <p class="member-role">Product manager</p>
+
+              <div class="member-stats">
+                <div class="stat-item">
+                  <span class="stat-label">Projects</span>
+                  <span class="stat-value">24</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Tasks</span>
+                  <span class="stat-value">132</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Insights</span>
+                  <span class="stat-value">31</span>
+                </div>
+              </div>
+
+              <button class="btn btn-outline-dark btn-view-profile">
+                View profile
+              </button>
+            </div>
+          </div>
+
+          <!-- Team Member Card 6 -->
+          <div class="team-card">
+            <div class="card-body">
+              <div class="member-avatar mb-3">
+                <img
+                  src="https://i.pravatar.cc/120?img=45"
+                  alt="Sophie Bunn"
+                  class="rounded-circle"
+                />
+              </div>
+              <h5 class="member-name">Sophie Bunn</h5>
+              <p class="member-role">Product manager</p>
+
+              <div class="member-stats">
+                <div class="stat-item">
+                  <span class="stat-label">Projects</span>
+                  <span class="stat-value">24</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Tasks</span>
+                  <span class="stat-value">132</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Insights</span>
+                  <span class="stat-value">31</span>
+                </div>
+              </div>
+
+              <button class="btn btn-outline-dark btn-view-profile">
+                View profile
+              </button>
+            </div>
+          </div>
+
+          <!-- Team Member Card 7 -->
+          <div class="team-card">
+            <div class="card-body">
+              <div class="member-avatar mb-3">
+                <img
+                  src="https://i.pravatar.cc/120?img=29"
+                  alt="Emili Rose"
+                  class="rounded-circle"
+                />
+              </div>
+              <h5 class="member-name">Emili Rose</h5>
+              <p class="member-role">Product manager</p>
+
+              <div class="member-stats">
+                <div class="stat-item">
+                  <span class="stat-label">Projects</span>
+                  <span class="stat-value">24</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Tasks</span>
+                  <span class="stat-value">132</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Insights</span>
+                  <span class="stat-value">31</span>
+                </div>
+              </div>
+
+              <button class="btn btn-outline-dark btn-view-profile">
+                View profile
+              </button>
+            </div>
+          </div>
+
+          <!-- Team Member Card 8 -->
+          <div class="team-card">
+            <div class="card-body">
+              <div class="member-avatar mb-3">
+                <img
+                  src="https://i.pravatar.cc/120?img=16"
+                  alt="Louise Redknapp"
+                  class="rounded-circle"
+                />
+              </div>
+              <h5 class="member-name">Louise Redknapp</h5>
+              <p class="member-role">Product manager</p>
+
+              <div class="member-stats">
+                <div class="stat-item">
+                  <span class="stat-label">Projects</span>
+                  <span class="stat-value">24</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Tasks</span>
+                  <span class="stat-value">132</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Insights</span>
+                  <span class="stat-value">31</span>
+                </div>
+              </div>
+
+              <button class="btn btn-outline-dark btn-view-profile">
+                View profile
+              </button>
+            </div>
+          </div>
+
+          <!-- Team Member Card 9 -->
+          <div class="team-card">
+            <div class="card-body">
+              <div class="member-avatar mb-3">
+                <img
+                  src="https://i.pravatar.cc/120?img=68"
+                  alt="Robert Whistable"
+                  class="rounded-circle"
+                />
+              </div>
+              <h5 class="member-name">Robert Whistable</h5>
+              <p class="member-role">Product manager</p>
+
+              <div class="member-stats">
+                <div class="stat-item">
+                  <span class="stat-label">Projects</span>
+                  <span class="stat-value">24</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Tasks</span>
+                  <span class="stat-value">132</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Insights</span>
+                  <span class="stat-value">31</span>
+                </div>
+              </div>
+
+              <button class="btn btn-outline-dark btn-view-profile">
+                View profile
+              </button>
+            </div>
+          </div>
+
+          <!-- Team Member Card 10 -->
+          <div class="team-card">
+            <div class="card-body">
+              <div class="member-avatar mb-3">
+                <img
+                  src="https://i.pravatar.cc/120?img=69"
+                  alt="Robert Whistable"
+                  class="rounded-circle"
+                />
+              </div>
+              <h5 class="member-name">Robert Whistable</h5>
+              <p class="member-role">Product manager</p>
+
+              <div class="member-stats">
+                <div class="stat-item">
+                  <span class="stat-label">Projects</span>
+                  <span class="stat-value">24</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Tasks</span>
+                  <span class="stat-value">132</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Insights</span>
+                  <span class="stat-value">31</span>
+                </div>
+              </div>
+
+              <button class="btn btn-outline-dark btn-view-profile">
+                View profile
+              </button>
+            </div>
+          </div>
+
+          <!-- Team Member Card 11 -->
+          <div class="team-card">
+            <div class="card-body">
+              <div class="member-avatar mb-3">
+                <img
+                  src="https://i.pravatar.cc/120?img=47"
+                  alt="Robert Whistable"
+                  class="rounded-circle"
+                />
+              </div>
+              <h5 class="member-name">Robert Whistable</h5>
+              <p class="member-role">Product manager</p>
+
+              <div class="member-stats">
+                <div class="stat-item">
+                  <span class="stat-label">Projects</span>
+                  <span class="stat-value">24</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Tasks</span>
+                  <span class="stat-value">132</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Insights</span>
+                  <span class="stat-value">31</span>
+                </div>
+              </div>
+
+              <button class="btn btn-outline-dark btn-view-profile">
+                View profile
+              </button>
+            </div>
+          </div>
+
+          <!-- Team Member Card 12 -->
+          <div class="team-card">
+            <div class="card-body">
+              <div class="member-avatar mb-3">
+                <img
+                  src="https://i.pravatar.cc/120?img=48"
+                  alt="Robert Whistable"
+                  class="rounded-circle"
+                />
+              </div>
+              <h5 class="member-name">Robert Whistable</h5>
+              <p class="member-role">Product manager</p>
+
+              <div class="member-stats">
+                <div class="stat-item">
+                  <span class="stat-label">Projects</span>
+                  <span class="stat-value">24</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Tasks</span>
+                  <span class="stat-value">132</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Insights</span>
+                  <span class="stat-value">31</span>
+                </div>
+              </div>
+
+              <button class="btn btn-outline-dark btn-view-profile">
+                View profile
+              </button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
